@@ -1,0 +1,9 @@
+pyproject.toml
+mcpserver/__init__.py
+mcpserver/server.py
+mcpserver/tools.py
+mcpserver.egg-info/PKG-INFO
+mcpserver.egg-info/SOURCES.txt
+mcpserver.egg-info/dependency_links.txt
+mcpserver.egg-info/requires.txt
+mcpserver.egg-info/top_level.txt
